@@ -11,33 +11,35 @@ With over **13 years of experience** in the ISP industry, I focus on building re
 - **Leadership:** Strategic planning, CTO governance, and mentoring engineering teams.
 
 ### 🎮 Beyond the Server Room
-- **Game Dev:** Currently exploring software architecture and stylized 3D graphics using **Unreal Engine 4/5** and **C++**.
-- **Craftsmanship:** Enjoy working with wood (electric guitars) and blacksmithing.
+- **Game Dev:** Exploring software architecture and stylized 3D graphics using **Unreal Engine 4/5** and **C++**.
+- **Craftsmanship:** Enjoy working with wood (building custom electric guitars) and blacksmithing.
 
 ### 🛠️ Tech Stack & Tools
 - **OS:** Linux (Debian, LMDE), FreeBSD, Windows Server.
-- **DevOps:** Docker, Proxmox (PVE/PBS), Git/GitLab, Ansible.
-- **Languages:** Bash (Expert), Python & C++ (Deepening), SQL (PostgreSQL).
+- **DevOps & Virtualization:** Docker, Proxmox (PVE/PBS), Git/GitLab, Ansible.
+- **Languages & Web:** Bash (Expert), Python, TypeScript / Node.js / React, C++ (Basics).
+- **Databases:** SQLite (WAL), PostgreSQL.
 
 ---
 
 ### 🛠 Key Projects & Toolsets
-* **[S4K Admin Toolbox](https://github.com/andsyrovatko/s4k-admin-toolbox)** — My primary collection of battle-tested automation scripts (Networking, Backup, System Management).
-* **[Modbus Relay Controller](https://github.com/andsyrovatko/s4k-modbus-relay-controller)** — Dedicated Python tool for industrial automation and hardware control.
-* **[PVE Rsync Backup Pro (Bash)](https://github.com/andsyrovatko/s4k-pve-rsync-backup)** — High-precision backup automation for Proxmox VE. Uses real-time log parsing to identify snapshots, handles rsync transfers with atomic file lists, and includes safety-first remote cleanup logi
+- **[S4K NetTopo Maps](https://github.com/andsyrovatko/s4k-nettopo-maps)** — Self-hosted real-time network topology, GPON/FTTH infrastructure mapping, and ICMP/Zabbix monitoring platform built with Node.js, React, TypeScript, SQLite, and Docker.
+- **[S4K Admin Toolbox](https://github.com/andsyrovatko/s4k-admin-toolbox)** — Collection of battle-tested automation scripts for networking, backups, and Linux system administration.
+- **[Modbus Relay Controller](https://github.com/andsyrovatko/s4k-modbus-relay-controller)** — Dedicated Python tool for industrial power monitoring, automation, and hardware relay control.
+- **[PVE Rsync Backup Pro (Bash)](https://github.com/andsyrovatko/s4k-pve-rsync-backup)** — High-precision backup automation for Proxmox VE using real-time log parsing, atomic rsync file lists, and safety-first remote cleanup logic.
 
 ---
 
 ### 🌍 Languages
-- **Ukrainian & Russian:** Native/C2.
+- **Ukrainian & Russian:** Native / C2.
 - **English:** B1/B2 (Professional Working Proficiency).
 - **Polish:** A1 (Learning).
-- **Spanish:** Future goal!.
+- **Spanish:** Future goal!
 
 ---
 
 ### 📫 Let's Connect
-- **LinkedIn:** [[andsyrovatko](https://www.linkedin.com/in/andsyrovatko/)]
+- **LinkedIn:** [andsyrovatko](https://www.linkedin.com/in/andsyrovatko/)
 - **Location:** Based in Dnipro, Ukraine 🇺🇦
 
 *"I value economic feasibility and rational problem solving over obsessive technology updates."*
