@@ -24,6 +24,7 @@ With over **13 years of experience** in the ISP industry, I focus on building re
 
 ### 🛠 Key Projects & Toolsets
 - **[S4K NetTopo Maps](https://github.com/andsyrovatko/s4k-nettopo-maps)** — Self-hosted real-time network topology, GPON/FTTH infrastructure mapping, and ICMP/Zabbix monitoring platform built with Node.js, React, TypeScript, SQLite, and Docker.
+- **[S4K NetTopo RTG](https://github.com/andsyrovatko/s4k-nettopo-rtg)** — Lightweight self-hosted network traffic grapher and real-time ICMP/SNMP availability monitoring platform (modern MRTG/RTG replacement) built with Node.js, Fastify, React, TypeScript, SQLite, and Docker.
 - **[S4K Admin Toolbox](https://github.com/andsyrovatko/s4k-admin-toolbox)** — Collection of battle-tested automation scripts for networking, backups, and Linux system administration.
 - **[Modbus Relay Controller](https://github.com/andsyrovatko/s4k-modbus-relay-controller)** — Dedicated Python tool for industrial power monitoring, automation, and hardware relay control.
 - **[PVE Rsync Backup Pro (Bash)](https://github.com/andsyrovatko/s4k-pve-rsync-backup)** — High-precision backup automation for Proxmox VE using real-time log parsing, atomic rsync file lists, and safety-first remote cleanup logic.
